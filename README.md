@@ -11,12 +11,12 @@ AI process automation · Business and data analysis · Madrid, Spain
 
 ## Personal projects
 
-- **Agents for recurring tasks** · Jun 2026 – present
-  4 Telegram bots that run Claude Code agents 24/7 on my Linux server. They monitor sources, rank opportunities with auditable rules and quoted evidence, and prepare drafts and deadline alerts. Each bot has least-privilege access and the model and effort its task needs; fixed context per message went from 56,000 to 20,000 tokens.
-- **Agent skills and their evaluation** · Jul 2026 – present
-  14 skills that guide the agents to explain and check statistics, optimization and data mining exercises using reference material, plus 21 known-answer cases and rubrics to evaluate them.
 - **Support agent prototype and business case** · Oct 2026
-  Discovery, answers to 13 objections and an ROI calculator for a fictional online store, and a RAG prototype that chose the right action in 89.8% of 59 test cases.
+  Discovery, an ROI calculator and answers to 13 objections for rolling out a support agent at a fictional online store, plus a RAG prototype that chose the right action in 53 of 59 test cases (89.8%).
+- **Agents for monitoring and prioritization** · Jun 2026 – present
+  4 Telegram bots with Claude Code agents that monitor sources and prepare drafts and deadline alerts. I decide what gets sent or published. The ranking engine has read over 4,000 postings and scores each one with rules, quoting the sentence behind the decision. It has 500 automated tests, and a second model reviews the changes. Each bot has least-privilege access and the model its task needs; fixed context per message went from 56,000 to 20,000 tokens.
+- **Agent skills and their evaluation** · Jul 2026 – present
+  14 skills that agents use to explain and check statistics, optimization and data mining exercises from reference material. To evaluate them, I built 21 known-answer cases and rubrics.
 
 ## Skills
 
